@@ -1,0 +1,128 @@
+/* nav bar */
+nav {
+    background-color: #F9E9BE;
+    font-weight: bold;
+    align-items: center;
+    border-bottom: 2px solid #895129;
+}
+/* common */
+.top {
+    background-color: #895129
+}
+/* common */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #F9E9BE;
+}
+.sec{
+    
+}
+.line{
+    width: 100px;
+    background-color: #895129;
+    height: 2px;
+    margin-top: 10px;
+}
+.imgli {
+    width: 280px;
+    height: 250px;
+}
+
+.cart {
+    width: 300px;
+    border-radius: 20px;
+    text-align: center;
+    height: 350px;
+    padding-top: 5px;
+    margin: 10px;
+    box-shadow: 5px 5px 10px gray;
+
+
+}
+
+.btn{
+    background-color: #605b24;
+    color: white;
+}
+
+.ht{
+margin-top: 150px;
+margin-bottom: 20px;
+}
+.sp{
+    border-bottom: 2px solid #895129;
+}
+.bxr{
+    margin-top: 5px;
+}
+article{
+   border: 2px solid #895129;
+    border-radius: 10px;
+    width: 350px ;
+}
+aside{
+ width: 1000px;
+}
+.img{
+    height: 350px;
+    margin-top: 10px;
+    border-radius: 20px;
+}
+.sec{
+    display: flex;
+    flex-wrap: wrap;
+    gap:20px
+    
+}
+
+
+
+
+/* laptop */
+@media(min-width:1024px) {
+   
+    /* footer */
+    .foot{
+        gap: 150px;
+    }
+}
+/* taplet */
+@media(min-width:768px) and (max-width:1023px) {
+    /* footer */
+    .foot{
+        gap:20px
+    }
+    /* aside{
+        width: 800px;
+    } */
+}
+
+/* mobile */
+@media(max-width:767px) {
+    /* common */
+    .top {
+        font-size: 10px;
+        font-weight: bolder;
+    }
+    .foot{
+        gap: 20px;
+    }
+}
+
+/* common */
+footer{
+    background-color: #895129;
+}
+.foot-img{
+    width:200px;
+    height:200px;
+    margin-left: 20px;
+
+}
+.foot{
+    
+    border-bottom: 2px solid  #F9E9BE;
+    color: wheat;
+}

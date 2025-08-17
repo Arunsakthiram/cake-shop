@@ -1,0 +1,132 @@
+/* nav bar */
+nav {
+    background-color: #F9E9BE;
+    font-weight: bold;
+    align-items: center;
+    border-bottom: 2px solid #895129;
+}
+/* common */
+.top {
+    background-color: #895129
+}
+/* common */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #F9E9BE;
+}
+section{
+    margin-top: 130px
+}
+
+.email{
+    border-bottom: 2px solid #895129;
+    padding-bottom: 30px;
+}
+.Password{
+    border-bottom: 2px solid #895129;
+    padding-bottom: 30px;
+}
+.ft{
+    font-weight: bold;
+    text-decoration: underline;
+}
+.btn{
+    background-color: #605b24;
+    color: white;
+}
+.line{
+    background-color: #895129 ;
+    width: 50px;
+    height: 2px;
+}
+
+
+/* laptop */
+@media(min-width:1024px) {
+   .img2{
+    width: 300px;
+    height: 150px;
+   }
+   .img1{
+    margin-left: 50px;
+   }
+   .img3{
+    margin-top: -80px;
+   }
+   .login{
+    width: 500px;
+}
+.line{
+    width: 190px;
+    margin-top:15px ;
+    margin-left:3px ;
+    margin-right: 3px;
+}
+.robot{
+    margin-left: 150px;
+}
+}
+/* taplet */
+@media(min-width:768px) and (max-width:1023px) {
+    .img1{
+     width: 200px;
+      height: 200px;
+
+      margin-top: 20px;
+    }
+    .img2{
+      width: 200px;
+      height: 100px;
+    }
+    .img3{
+      width:150px;
+      height: 150px;
+      margin-top: -50px;
+    }
+    .img{
+        width: 50%;
+    }
+    .login{
+        width:300px;
+    }
+    .line{
+        width: 100px;
+        margin-top: 15px;
+    }
+    .robot{
+        margin-left: 35px;
+    }
+}
+
+/* mobile */
+@media(max-width:767px) {
+    /* common */
+    .top {
+        font-size: 10px;
+        font-weight: bolder;
+    }
+    .img2{
+    width: 50%;
+    height: 80%;
+    margin-top: 20px;
+    }
+    .img3{
+     width: 50%;
+     height: 50%;
+     margin-top: -50px;
+    
+    }
+    .img1{
+        width: 50%;
+        margin-left: 50px;
+    }
+   .line{
+    margin-top: 15px;
+    width:45px;
+    margin-left: 3px;
+    margin-right: 3px;
+   }
+}
+

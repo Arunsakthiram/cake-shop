@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="payment.css">
+
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+    <div class="top containe fixed-top">
+        <p class="fw-bold text-white text-center">Welcome to Our Shop. Kindly Note,Currently We Delivery To All
+            Location!.Thank You For Your Love And Support.</p>
+
+        <nav class="navbar navbar-expand-lg  " id="nav">
+            <div class="container-fluid">
+                <img src="logo.jpg" class="rounded-circle " alt="cake shop" width="50" height="50">
+
+                <a class="navbar-brand text-dark " href="#"></a>
+                <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav  mb-2 mb-lg-0 me-5">
+                        <li class="nav-item">
+                            <a class="nav-link active text-dark " href="home.html">PRODUCTS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark " href="about us.html">ABOUT US</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-dark ms-" href="special cakes.html">SPECIAL CAKES</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark ms-" href="snacks.html">SNACKS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark ms" href="contact.html">CONTACT US</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex me-5 ms-auto " role="search">
+                        <input class="form-control me-2 rounded-4 " id="search" type="search"
+                            placeholder="Search Here.. " aria-label="Search">
+
+                    </form>
+                    <a href="login.html">
+                        <i class='bxr  bxs-user-circle fs-2 me-3' style='color:#0b0d0b'></i>
+                    </a>
+                    <a href="shoping cart.html">
+                        <i class='bxr  bxs-cart-plus fs-2 me-5' style='color:#0b0d0b'></i>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </div>
+    <!-- carts -->
+    <section class="container section">
+        <h5 class="text-center">Payment</h5>
+        <div class="text-center d-flex justify-content-center">
+            <div class="line "></div>
+            <i class='bxr  bxs-diamond' style='color:#824b13'></i>
+            <div class="line "></div>
+        </div>
+
+    </section>
+
+    <section class="sec2 container">
+        <form class="row g-3">
+            <div class="mb-3">
+                <label for="formGroupExampleInput" class="form-label">Contact</label>
+                <input type="text" class="form-control" id="formGroupExampleInput" placeholder="Email Or Phone Number">
+            </div>
+            <div class="mb-3">
+                <label for="formGroupExampleInput" class="form-label">Delivery</label>
+                <input type="text" class="form-control" id="formGroupExampleInput" placeholder="Country/Region">
+            </div>
+            <div class="col-md-6 ">
+                <label for="validationTooltip03" class="form-label"></label>
+                <input type="text" class="form-control" id="validationTooltip03" placeholder="First Name" required>
+                <div class="invalid-tooltip">
+                    Please provide a valid city.
+                </div>
+            </div>
+            <div class="col-md-6 ">
+                <label for="validationTooltip03" class="form-label"></label>
+                <input type="text" class="form-control" id="validationTooltip03" placeholder="Last Name" required>
+                <div class="invalid-tooltip">
+                    Please provide a valid city.
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <label for="formGroupExampleInput" class="form-label"></label>
+                <input type="text" class="form-control" id="formGroupExampleInput" placeholder="Address">
+            </div>
+
+            <div class="mb-3">
+                <label for="formGroupExampleInput" class="form-label"></label>
+                <input type="text" class="form-control" id="formGroupExampleInput" placeholder="Appartment">
+            </div>
+            <div class="col-md-4">
+
+                <label for="validationDefault01" class="form-label"></label>
+                <input type="text" class="form-control" id="validationDefault01" placeholder="city" value="Mark"
+                    required>
+            </div>
+
+            <div class="col-md-4">
+                <label for="validationDefault01" class="form-label"></label>
+                <input type="text" class="form-control" id="validationDefault01" placeholder="State" value="Mark"
+                    required>
+            </div>
+
+            <div class="col-md-4">
+                <label for="validationDefault01" class="form-label"></label>
+                <input type="text" class="form-control" id="validationDefault01" placeholder="Pin" value="Mark"
+                    required>
+            </div>
+
+            <div class="mb-3">
+                <label for="formGroupExampleInput" class="form-label"></label>
+                <input type="text" class="form-control" id="formGroupExampleInput" placeholder="Phone">
+            </div>
+
+            <div class="mb-3">
+                <label for="formGroupExampleInput" class="form-label">shoping Address</label>
+                <input type="text" class="form-control" id="formGroupExampleInput"
+                    placeholder="Enter Your Shopping Address To View Available Shipping Method">
+            </div>
+        </form>
+        <p class="">Payment</p>
+        <p class="">All Transaction Are Secure And Encrypted.</p>
+    </section>
+    <section class="container">
+        <div class="layer">
+            <div class=" ms-2 mt-3 d-flex">
+                <i class='bxr fs-2 bx-radio-circle-marked' style='color:#88db2c'></i>
+                <p class="">Phone Payment GateWay(Gpay,Cards & Netbanking)</p>
+
+            </div>
+            <div class=" ms-2 d-flex">
+                <i class='bxr  bx-radio-circle fs-2' style='color:#0b0c0b'></i>
+                <p class="">Netbanking/Upi payment</p>
+            </div>
+            <div class="ms-2 d-flex">
+                <i class='bxr  bx-radio-circle fs-2' style='color:#0b0c0b'></i>
+                <p class="">Credit/Debit</p>
+            </div>
+            <div class=" ms-2 d-flex">
+                <i class='bxr  bx-radio-circle fs-2' style='color:#0b0c0b'></i>
+                <p class="">Cash On Delivery</p>
+            </div>
+        </div>
+       
+        <!-- Button trigger modal -->
+<button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+ pay Now
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+    </div>
+      <div class="modal-body">
+        <i class='bx  bx-check'  style='color:#0b0c0b'></i> 
+    Payment successfull
+      </div>
+      
+    </div>
+  </div>
+</div>
+       
+    </section>
+
+
+
+
+
+    <!-- footer section -->
+    <footer class="">
+        <div class="d-flex flex-wrap foot ms-3">
+            <img src="logo.jpg" alt="" class=" mt-5 foot-img rounded-4 ">
+            <div class="text-white mt-5  ">
+                <p class="fw-bold fs-5 text-white ">ONLINE SHOPPING</p>
+                <P class="">Home<br>
+                    Products<br>
+                    about Us<br>
+                    Special cake<br>
+                    Snacks<br>
+                    Contact</P>
+            </div>
+            <div class="text-white mt-5 ">
+                <p class="fw-bold fs-5  text-white ">USEFUL LINKS</p>
+                <P class="">T&C<br>
+                    Booking<br>
+                    Cancellation<br>
+                    Privacy Policy<br>
+                    Return/Refunds<br>
+                    Payments</P>
+            </div>
+            <div class="text-white mt-5 ">
+                <p class="fw-bold fs-5">CONTACT US</p>
+                <div class="d-flex">
+                    <i class='bx  bxs-location' style='color:#d9e0d9'></i>
+                    <p class="">Manek Ratna <br> 3rd Floor,Block No.304,<br>
+                        Ryna Arcade,Zakeria Road,Malad(west),<br>
+                        Maharashtra,Mumbai,Pincode:400064</p>
+                </div>
+                <div class="d-flex">
+                    <i class='bx  bxs-phone' style='color:#d9e0d9'></i>
+                    <p class="">+91 8879438031</p>
+                </div>
+                <div class="d-flex">
+                    <i class='bx  bxs-envelope' style='color:#d9e0d9'></i>
+                    <p class="">info@cakeshop.com</p>
+                </div>
+            </div>
+        </div>
+        <div class="d-flex flex-wrap justify-content-center mt-5">
+            <p class="fw-bold text-white me-5 ms-2"> © 2021-2025 WWW.Cakeshop.Com All Rights Reserved.</p>
+
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd+UAAAAAXNSR0IArs4c6QAAA+5JREFUSEvVVk2IHEUU/l5316vZmb0YkhCXaDCBVROUjf8RDARET6siKIo/GEUwaBTRKEY8uXpwg5oYf/AQSVRE9CJ6EmMQc0gQNbAkKmqM+BcNGtDsbtertp9TQ4/MzvTYk8uC79Zd9ep7P9/7qgjzbDTPePhfAMa1Wu20LMtG4jj+3Tl3BIAbtFKDZriImTcCuALA+QCSLoCDqro7juNn0jQNAfS1SkBr7f2qOgGgXpxyCMAUgO8ArCKiNaq6sFjLVHWr9/7Rfln/FyAZY54jorsBzKjqi3Ecby/LoFarLcvz/C4ADwMtXkxFUXR1mqYhqDnWF9AYs70AOxJF0bqqUoVTkyS5NIqiVwEsB/CtiIwBONGJWApojNlARC8A+D5JkjUzMzO/DEoKAA1m/qjo9dsicl0V4DAzh8Y3iGjMOfcVAGOMuR1A6r3fWQXOzGcD+ByAjaLo8jRNd7d9ejK01j6gqluaFZoQkcfCRmZ+skmCRwD8bYxZOj09fbQK1Fr7oKpOEtFe59xlfQGZ+RMAFxhjTm0fzMzfAFgRnIhok3MuBFRllplD/yIRWQTgj5Z/p9fw8PBiEfkVwH4RuaS9xsxfADir+H5HRK6pQisqsw/AxZ1lnQNojFlNRJ8BeE1EbukAfArAJgA+iqIzy+heFoAx5lkiuk9Vb2v3fg5grVZbl+f5h4Ghzrkwfy1rNBpLvPeBSJaIxp1z7w2SoTFmPRHtIKKHnHOTPSU1xlxERPublH5XRK7qPNRau1FVtwH4K8/z8SzLAvVbNjQ0tHR2dvbH7iAKlXpaVe/w3u/oAQQQNPM3AIdEZFX3AcwchvpmAArgcRGZYOZrAexU1TC3u7z3B9p+1tqXVfVOIrrSOfd+GWAYgTB3o0Q06pz7ugs0yN1WIgpCHixI1xmde0RkMYBj4Z8x5igRLRCRBW3F6ZlDZm4RhIhecs5tKOtVkVUQ9DDgnfaDiJwefjDz9c31NwHMYXUPYL1eH8my7HBwKqL9sx9BjDHnAbg1iqIxVT2WJMm9hQwGeTsIYJmqru4sc5mWxsx8HEAuIqcU/RqElP/uYeY3ANygqs977+/pdO4BTJJkbfN2CAx8S0RCWU7G6sz8SpN0wW9KRC7svhfLevhEs5qbw+yo6s8AwnisVdXXmXlLHx1daK29UVU3A1gC4EAcx+Nlo1IG+CmA0Jsy8wD2APgJQBDwEQArAYRMgoUbf5v3PgCXvnO6Adtz6Ilon6p+kOf5nizLvrTW3qSqgbWjJZGcIKJdRDRZdVF3S9tyVV3hnNvbfC7MlqUYVCXP83NU9VxVPR7H8eE0TT8e9OVW+Yg6GcYMsnfeAf8BUh+gLDYxlmoAAAAASUVORK5CYII="
+                class="ms-5" alt="Bootstrap" width="30" height="30">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd+UAAAAAXNSR0IArs4c6QAAAt5JREFUSEu9lk2oTVEUx/9r33PWfk+k9wYmJDE38UhKYoBMFAMSIaH0lOQrj+f5JkS+igxIrygmYqgenoFMKANlhpj4KOo6e5177/KO3nnde+4595xLObOzz/qv3/6fvfbam/CfH/rPPLQLnGitnVer1aYQ0SRV/WKM+eicewHgS5HJFwEaZl4FYAOARQC8lMQ1VX0K4FYYhrcBVLPgLYHW2sWqehXAjCKzH435QETbnHMP0zSZQGvtTlU9A8C0AYtDFUCfiJxMalOB1tpdo7C/YDVIDojI8fqRJqC1dpmqPipA+gHgAoC3xpjPAEq1Wm02gAZXRLTcOfcgzpcEesz8DsC0HOAbz/OWlMvlT4m4bmb+mhh7LyJRDVSi8Qag7/ubiOhGDqyqqj1hGL5KiUsDQlU3h2H4J28DkJlfAuhpBSSiYefc/PoYz/MWGGOisQkA9qToX4rInAZgZ2fnlGq1+iFv7YjounNuaxzHzCsB3MvTeZ43OVqCMYe+768nopt5QgAnRKQvjrPW7lDV83k6Vd0QhuGtMSAzR0mO5QmjKhSR/e0CY129w3NEtDMNqKpDRPQk+maMeRYEweM4zvf9uUS0dPR9KoCNGZMeFJG19Q77R4rocEbwIRE5kueemdcAGMyY9JUwDHvrHW4homsZSftF5GgB4ACAQxlxUas7Ue9wJoDX/+jwDoDoZGl6jDELgyAYSu7DjwAm5zhJVmmvql7K0fwUke6o2ySBB0fqIm+tklW6XVUv5gDPisjupk4DoIuZ3wMY3yJBuw4Dz/Oml8vlqME3XzGYeQWA+y2A7TpcLSJ343yp5yEzR/3wdAa0HYdN2ynzxGfmvQBOpUCLAgdEpGlfF7nTRKXeVQfO+6XfiWidcy71EC9ya4vOuH0j18Dekd/cmdJL4yotA7gsItFSfMuqgSLAWDuuo6NjbqVSkUqlMlzXS2eVSqWuIAieA/iV143aAeblKvT9N1HJPyzgnkgJAAAAAElFTkSuQmCC"
+                class="ms-3" alt="Bootstrap" width="30" height="30">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd+UAAAAAXNSR0IArs4c6QAAA95JREFUSEvNVl2IVVUU/r7T2WtHUyBCfyrYi5TUlA9RRGJR4EO99AMNVj5EEEmNmoZN9B9m9qeYPij9QPZLqY9F9DCERlQMEVlUD0ZEIQZJxEyz1773rM4e7hnOnXuvc6eHof149l77O+tb3/rWJuZ5cZ7x8L8EpPd+GclFs7HRbDZPxhi/BVD0OtszQxEZNLOXSF4N4IzZwGr7AcBYURQjjUbj8My4roDe+40JDEAG4G8AvwD4EsCvPf+cXGJmVwC4AMBZrXNbVfWxekwHoHNuBckxkn+a2TpVPTCH7KaOishNZraP5DlZll03OTk5Wt3RDXCU5LUkbwghfDQXMOfc5VmWrcyy7IOiKC4tM/4QwI+qelEvwLNF5ASAo6o6OBewVmZHAVxsZi/HGDeISBLQJQAGVTXttbdFnuersiz7FMC7qnp7F8CFIrKe5PVmdhmA7wGMOud2jY+PH/fe7zWzNWY2HGPcLyJvAbgDwJCqvt8BKCK3lH9z0Mz2xBiH64AiMgTglZog6tsTZrY5xri3/tE5t4PkAySHQwh7OgCdc2tJ7i/rvk1VH6mCvfcXmtnXAE4H8AKAN1T1mPd+qZndVvbd4wBOM7OrYoxfVHEi8hyALSQ3hRB2dgO8i+TrJdVPqeqTtcBDAG4G8JCqPj+Taufc3SRfLak+HEJYVYvbnmJIbg4h7DgV4NOq+kQtMPXfElVNGabG7lgiMgmgoapn1uKeBTBCcksIITHTLpoapc+o6qOtwFxEIoC/VHVBL+WKyE8AluV5vnhiYuL3lmq3AkilGVHVRG9PwO2q+nDtT39ODtJHhkVJ+bQNisi2kpF0z3Qp2hpfRO4E8OZM0YjIVA3N7J4YY1Jq26rU3aWGFaUPhhCSVbZnKCKpZ1LvtGXonLuS5GeJVpJrQwjJQaZWnufXZFn2DoBFJFeHED6p9pxzLybBkNwYQtjVDfDW0hkOmNnOGOOmehqt+r4GwJH8w8yOAVgK4DwAzdRvIYTdM2J2k7zfzO6NMe7rAKw5zduqmuidSd3yZAokk/TzNPdIfl4UxYYY41iX86k86Z41pZ++1wE4MDBwbozxeB9e6p1zgzHG70pB/HMK5VbeuiLG+E0HYEvKyR+Xk7yxXqtel/b67r1fXTrPx612Wli9AjrGk4gkRzlkZifKWt33H+fhUJoYaR6Wc3V9vbZdJ375vDgIIBl5Wr8BOALghz6yTHNvZWnyi6foI4+0rM6q2F5vGjrn1pFMXlg9F/rAmz6S7C89L5K7JJeaXrM9Exc454ZInt8PGsmTzWbzq0ajkQQy3i1mNsB+cOZ0Zt4B/wXDH6gsaxS1zwAAAABJRU5ErkJggg=="
+                class="ms-3" alt="Bootstrap" width="30" height="30">
+        </div>
+
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

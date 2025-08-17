@@ -1,0 +1,77 @@
+/* nav bar */
+nav {
+    background-color: #F9E9BE;
+    font-weight: bold;
+    align-items: center;
+    border-bottom: 2px solid #895129;
+}
+/* common */
+.top {
+    background-color: #895129
+}
+/* common */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #F9E9BE;
+}
+/* banner */
+.img1{
+    width: 100%;
+    height: 400px;
+    margin-top: 100px;
+}
+.img2{
+    width: ;
+    height:350px ;
+}
+
+/* laptop */
+@media(min-width:1024px) {
+   
+    /* footer */
+    .foot{
+        gap: 150px;
+    }
+}
+/* taplet */
+@media(min-width:768px) and (max-width:1023px) {
+    /* footer */
+    .foot{
+        gap:20px
+    }
+     .para{
+        line-height: 18px;
+        font-size: 13px;
+    }
+}
+
+/* mobile */
+@media(max-width:767px) {
+    /* common */
+    .top {
+        font-size: 10px;
+        font-weight: bolder;
+    }
+    .foot{
+        gap: 20px;
+    }
+   
+}
+
+/* common */
+footer{
+    background-color: #895129;
+}
+.foot-img{
+    width:200px;
+    height:200px;
+    margin-left: 20px;
+
+}
+.foot{
+    
+    border-bottom: 2px solid  #F9E9BE;
+    color: wheat;
+}

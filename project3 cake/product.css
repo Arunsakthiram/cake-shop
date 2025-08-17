@@ -1,0 +1,120 @@
+/* nav bar */
+nav {
+    background-color: #F9E9BE;
+    font-weight: bold;
+    align-items: center;
+    border-bottom: 2px solid #895129;
+}
+/* common */
+.top {
+    background-color: #895129
+}
+/* common */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #F9E9BE;
+}
+.section{
+    margin-top: 150px;
+}
+.line{
+    width: 100px;
+    background-color: #895129;
+    height: 2px;
+    margin-top: 10px;
+}
+ .btn{
+    background-color: #605b24;
+    color: white;
+}
+.star{
+    border-bottom: 2px solid #895129;
+    margin-bottom: 10px;
+    width: 300px;
+}
+.im img{
+    height: 250px;
+
+}
+.boot{
+    border-bottom: 2px solid #895129;
+    
+     padding-bottom: 15px;
+}
+.min{
+    background-color: rgb(208, 208, 91);
+    width: 300px;
+}
+.kg{
+    border: 2px solid black;
+    width: 300px;
+    padding-left: 5px;
+}
+
+
+
+/* laptop */
+@media(min-width:1024px) {
+   
+    /* footer */
+    .foot{
+        gap: 150px;
+    }
+    .first{
+        margin-left:100px;
+    }
+    .img1{
+        width: 500px;
+    }
+    .boot{
+        width: 500px;
+    }
+    
+   
+}
+/* taplet */
+@media(min-width:768px) and (max-width:1023px) {
+    /* footer */
+    .foot{
+        gap:20px
+    }
+    .boot{
+        width: 500px;
+    }
+    
+    
+}
+
+/* mobile */
+@media(max-width:767px) {
+    /* common */
+    .top {
+        font-size: 10px;
+        font-weight: bolder;
+    }
+     .foot{
+        gap:20px
+    }
+    .boot{
+        width: 300px;
+    }
+    
+}
+
+/* common */
+footer{
+    background-color: #895129;
+}
+.foot-img{
+    width:200px;
+    height:200px;
+    margin-left: 20px;
+
+}
+.foot{
+    
+    border-bottom: 2px solid  #F9E9BE;
+    color: wheat;
+}
